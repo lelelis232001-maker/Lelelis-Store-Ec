@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Lelelis Store EC</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                brand: {
+                  50: '#FAF8FC', 100: '#F4EEFB', 200: '#E8DCF7',
+                  300: '#D9C8EB', 600: '#9B7CC3', 800: '#5A3D7C', 900: '#2E124D',
+                },
+                accent: {
+                  gold: { 100: '#FBF7ED', 500: '#D1B46A', 600: '#BFA156', 700: '#9C7E39', }
+                }
+              },
+              fontFamily: {
+                sans: ['Montserrat', 'sans-serif'],
+                serif: ['Playfair Display', 'serif'],
+              }
+            }
+          }
+        }
+    </script>
+    
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FAF8FC; }
+        ::-webkit-scrollbar-thumb { background: #E8DCF7; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #9B7CC3; }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+
+<body class="bg-brand-50 text-black font-sans antialiased selection:bg-brand-200 selection:text-black">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+            <a href="#" class="flex flex-col">
+                <span class="font-serif text-2xl font-bold tracking-widest text-black">LELELIS</span>
+                <span class="text-[9px] tracking-[0.3em] font-sans text-brand-600 font-bold uppercase text-center -mt-1">Store EC</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center space-x-8 text-xs font-semibold tracking-widest uppercase">
+                <a href="#inicio" class="text-brand-600 hover:text-accent-gold-700 transition-colors">Inicio</a>
+            </nav>
+
+            <!-- Espacio para mantener el balance y simetría visual -->
+            <div class="w-10"></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="inicio" class="relative min-h-screen flex items-center justify-center overflow-hidden py-16 md:py-24 bg-gradient-to-b from-white to-brand-50">
+            <!-- Blobs decorativos de fondo -->
+            <div class="absolute top-20 -left-20 w-80 h-80 bg-brand-100 rounded-full mix-blend-multiply filter blur-3xl opacity-60 animate-pulse"></div>
+            <div class="absolute bottom-10 -right-20 w-96 h-96 bg-accent-gold-100 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+            
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+                
+                <!-- Columna de contenido con el título optimizado -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-accent-gold-700 text-xs font-bold tracking-wider border border-brand-200 uppercase shadow-sm">
+                        ✦ Curaduría de Estilo en Guayaquil ✦
+                    </div>
+                    
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-black leading-[1.1]">
+                        Eleva tu estilo con la selección de accesorios y ropa que hace <span class="italic text-accent-gold-700 font-normal">match</span> contigo.
+                    </h1>
+                    
+                    <p class="text-neutral-800 text-base sm:text-lg max-w-xl mx-auto lg:mx-0 font-light leading-relaxed">
+                        Recorremos distribuidores y filtramos las mejores opciones para traer a la ciudad esas prendas, carteras y bisutería que te permiten armar tus mejores looks.
+                    </p>
+                </div>
+
+                <div class="lg:col-span-5 relative">
+                    <div class="relative w-full max-w-[400px] mx-auto aspect-square">
+                        <div class="absolute inset-0 rounded-3xl overflow-hidden border-8 border-white shadow-2xl rotate-3 transform transition-all hover:rotate-0 duration-500 bg-brand-100">
+                            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80" alt="Prendas seleccionadas Lelelis" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-900 text-white py-12 text-center">
+        <p>&copy; 2026 Lelelis Store EC. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+                header.classList.remove('bg-transparent', 'py-4');
+            } else {
+                header.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+                header.classList.add('bg-transparent', 'py-4');
+            }
+        });
+    </script>
+</body>
+</html>

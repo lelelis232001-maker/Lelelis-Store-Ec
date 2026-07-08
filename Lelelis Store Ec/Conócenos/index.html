@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Quiénes Somos? | Lelelis Store EC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                brand: {
+                  50: '#FAF8FC', 100: '#F4EEFB', 200: '#E8DCF7',
+                  300: '#D9C8EB', 600: '#9B7CC3', 800: '#5A3D7C', 900: '#2E124D',
+                },
+                accent: {
+                  gold: { 100: '#FBF7ED', 500: '#D1B46A', 600: '#BFA156', 700: '#9C7E39', }
+                }
+              },
+              fontFamily: {
+                sans: ['Montserrat', 'sans-serif'],
+                serif: ['Playfair Display', 'serif'],
+              }
+            }
+          }
+        }
+    </script>
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FAF8FC; }
+        ::-webkit-scrollbar-thumb { background: #E8DCF7; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #9B7CC3; }
+        html { scroll-behavior: smooth; }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-in-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+
+<body class="bg-white text-black font-sans antialiased selection:bg-brand-200 selection:text-black min-h-screen">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-3 items-center">
+            <!-- Izquierda: Logotipo de la marca -->
+            <div class="flex justify-start">
+                <a href="#" class="flex flex-col">
+                    <span class="font-serif text-2xl font-bold tracking-widest text-black">LELELIS</span>
+                    <span class="text-[9px] tracking-[0.3em] font-sans text-brand-600 font-bold uppercase text-center -mt-1">Store EC</span>
+                </a>
+            </div>
+            
+            <!-- Centro: Navegación equilibrada para deslizar suavemente -->
+            <div class="flex justify-center">
+                <nav class="text-xs font-semibold tracking-widest uppercase flex gap-6">
+                    <a href="#quienes-somos" class="text-brand-600 hover:text-accent-gold-700 transition-colors whitespace-nowrap">Conócenos</a>
+                </nav>
+            </div>
+
+            <!-- Derecha: Bloque vacío para mantener el perfecto equilibrio simétrico -->
+            <div class="flex justify-end"></div>
+        </div>
+    </header>
+
+    <main class="relative bg-gradient-to-b from-white via-brand-50 to-white overflow-hidden">
+        
+        <!-- Blobs decorativos gigantes flotando a lo largo de todo el lienzo para unificar las secciones -->
+        <div class="absolute top-20 -left-20 w-80 h-80 bg-brand-100 rounded-full mix-blend-multiply filter blur-3xl opacity-60 animate-pulse"></div>
+        <div class="absolute top-1/3 -right-20 w-96 h-96 bg-accent-gold-100 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+        <div class="absolute bottom-1/4 -left-40 w-96 h-96 bg-brand-100/50 rounded-full mix-blend-multiply filter blur-3xl opacity-50"></div>
+        <div class="absolute bottom-10 right-0 w-80 h-80 bg-accent-gold-100 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+
+        <!-- SECCIÓN 1: ¿Quiénes Somos? (Con espacio inferior reducido) -->
+        <section id="quienes-somos" class="relative min-h-[90vh] flex items-center justify-center pt-24 pb-8 md:pt-32 md:pb-12 relative z-10">
+            <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+                
+                <!-- Columna Izquierda: Historia e información de la marca -->
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left order-2 lg:order-1">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-accent-gold-700 text-xs font-bold tracking-wider border border-brand-200 uppercase shadow-sm">
+                        ✦ ¿Quiénes Somos? ✦
+                    </div>
+                    
+                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-black leading-[1.2]">
+                        Más que una tienda, <br>
+                        <span class="italic text-accent-gold-700 font-normal">una curaduría de estilo</span>
+                    </h1>
+                    
+                    <div class="space-y-4 text-neutral-800 text-sm sm:text-base font-light leading-relaxed">
+                        <p>
+                            En <strong class="font-medium text-brand-900">Lelelis Store EC</strong>, creemos que la moda es el lenguaje con el que te presentas al mundo. Nació con el propósito de simplificar tu día a día, buscando ese equilibrio perfecto entre las últimas tendencias y prendas atemporales.
+                        </p>
+                        <p>
+                            Nos tomamos el tiempo de buscar, filtrar y seleccionar minuciosamente cada prenda, cartera y accesorio. De esta manera, reunimos piezas versátiles que harán match instantáneo con lo que ya tienes en tu clóset.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 text-left">
+                        <div class="p-5 rounded-2xl bg-white border border-brand-100/60 shadow-sm hover:shadow-md transition-shadow duration-300">
+                            <h4 class="font-bold text-brand-900 text-xs uppercase tracking-wider mb-2 flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 rounded-full bg-accent-gold-500"></span> Misión
+                            </h4>
+                            <p class="text-xs text-neutral-600 leading-relaxed font-light">
+                                Acercarte lo mejor de la moda mediante una selección rigurosa, facilitando que armar tus outfits sea un proceso intuitivo y divertido.
+                            </p>
+                        </div>
+                        <div class="p-5 rounded-2xl bg-white border border-brand-100/60 shadow-sm hover:shadow-md transition-shadow duration-300">
+                            <h4 class="font-bold text-brand-900 text-xs uppercase tracking-wider mb-2 flex items-center gap-2">
+                                <span class="w-1.5 h-1.5 rounded-full bg-accent-gold-500"></span> Compromiso
+                            </h4>
+                            <p class="text-xs text-neutral-600 leading-relaxed font-light">
+                                Ofrecer artículos que destaquen por su diseño y calidad, brindando una experiencia confiable y un trato cercano en cada asesoría.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Imagen editorial enmarcada -->
+                <div class="lg:col-span-5 relative order-1 lg:order-2">
+                    <div class="relative w-full max-w-[380px] mx-auto aspect-[4/5]">
+                        <div class="absolute inset-0 rounded-3xl overflow-hidden border-8 border-white shadow-2xl rotate-3 transform transition-all hover:rotate-0 duration-500 bg-brand-100 flex items-center justify-center">
+                            <img 
+                                id="editorial-img"
+                                src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80" 
+                                alt="Curaduría Estética Lelelis Store" 
+                                class="w-full h-full object-cover fade-in"
+                                onerror="handleImageError(this)"
+                            >
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Divisor estético sutil: Un detalle floral minimalista que une en lugar de dividir -->
+        <div class="flex items-center justify-center py-4 relative z-10">
+            <span class="text-[9px] tracking-[0.5em] text-brand-300 font-bold uppercase">✦ &nbsp; ✦ &nbsp; ✦</span>
+        </div>
+
+        <!-- SECCIÓN 2: La Solución (Con espacio superior ajustado y amplio espacio inferior) -->
+        <section id="solucion" class="relative pt-8 pb-24 md:pt-12 md:pb-32 relative z-10">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                    
+                    <!-- Bloque Izquierdo: ¿Qué encontrarás en Lelelis? -->
+                    <div class="lg:col-span-6 relative order-2 lg:order-1">
+                        <div class="bg-white rounded-3xl p-8 sm:p-10 border border-brand-100 shadow-sm relative overflow-hidden hover:shadow-md transition-shadow duration-300">
+                            <div class="absolute top-0 right-0 w-32 h-32 bg-brand-100 rounded-full filter blur-xl opacity-40"></div>
+                            
+                            <span class="text-xs font-bold tracking-[0.2em] text-accent-gold-700 uppercase block">La Propuesta de Lelelis Store EC</span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold mt-2 mb-8 text-black leading-tight">
+                                ¿Qué encontrarás en Lelelis?
+                            </h3>
+                            
+                            <!-- Aumentamos el espacio interno (space-y-8) para evitar que se vea amontonado -->
+                            <div class="space-y-8 relative z-10">
+                                <div class="flex items-start gap-4">
+                                    <div class="w-8 h-8 rounded-full bg-brand-600 text-white flex items-center justify-center font-serif text-sm font-bold flex-shrink-0 shadow-sm">
+                                        1
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-brand-900 text-sm">Selección con estilo</h4>
+                                        <p class="text-xs text-neutral-600 leading-relaxed mt-1.5 font-light">
+                                            Solo traemos las piezas que se ven geniales y elevan cualquier look de forma instantánea.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <div class="w-8 h-8 rounded-full bg-brand-600 text-white flex items-center justify-center font-serif text-sm font-bold flex-shrink-0 shadow-sm">
+                                        2
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-brand-900 text-sm">Atención Personalizada</h4>
+                                        <p class="text-xs text-neutral-600 leading-relaxed mt-1.5 font-light">
+                                            Te asesoramos con los cortes de los artículos y la elasticidad antes de realizar tu envío.
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="flex items-start gap-4">
+                                    <div class="w-8 h-8 rounded-full bg-brand-600 text-white flex items-center justify-center font-serif text-sm font-bold flex-shrink-0 shadow-sm">
+                                        3
+                                    </div>
+                                    <div>
+                                        <h4 class="font-semibold text-brand-900 text-sm">Detalle Individual</h4>
+                                        <p class="text-xs text-neutral-600 leading-relaxed mt-1.5 font-light">
+                                            Puedes elegir y llevarte solo las piezas que de verdad te llamen la atención, sin necesidad de adquirir paquetes obligatorios.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Bloque Derecho: Nosotros hacemos la búsqueda y el filtro por ti -->
+                    <div class="lg:col-span-6 space-y-6 text-center lg:text-left order-1 lg:order-2">
+                        <div class="space-y-4">
+                            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white text-brand-800 text-xs font-bold tracking-wider border border-brand-200/50 uppercase shadow-xs">
+                                ✦ Nosotros filtramos por ti ✦
+                            </span>
+                            
+                            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-black leading-[1.2]">
+                                Nosotros hacemos la búsqueda y el filtro por ti
+                            </h2>
+                        </div>
+                        
+                        <div class="space-y-4 text-neutral-700 text-sm sm:text-base font-light leading-relaxed">
+                            <p>
+                                No necesitas recorrer infinitas tiendas ni comprar a ciegas. Nuestro propósito en <strong class="font-medium text-brand-900">Lelelis Store EC</strong> es buscar entre diversos distribuidores las piezas de tendencia que de verdad valen la pena, seleccionarlas con un ojo crítico y ponerlas a tu alcance.
+                            </p>
+                            <p>
+                                Traemos artículos individuales de moda, carteras ideales y bisutería seleccionada con estilo para que puedas armar tus propias combinaciones con la confianza de que cada pieza ha sido pre-seleccionada por su diseño y versatilidad.
+                            </p>
+                        </div>
+                        
+                        <!-- Añadido un margen superior (mt-8) para separar y destacar adecuadamente el bloque destacado -->
+                        <div class="border-l-4 border-accent-gold-500 pl-4 py-2.5 mt-8 italic text-neutral-800 text-xs sm:text-sm bg-white/70 backdrop-blur-xs rounded-r-xl shadow-xs">
+                            "Menos tiempo pensando qué ponerte, más tiempo disfrutando de tu look."
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-900 text-white py-12 text-center relative z-10">
+        <p class="text-xs tracking-wider text-brand-200">&copy; 2026 Lelelis Store EC. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // Manejo dinámico del menú superior durante el scroll
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+                header.classList.remove('bg-transparent', 'py-4');
+            } else {
+                header.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+                header.classList.add('bg-transparent', 'py-4');
+            }
+        });
+
+        // Genera un respaldo visual de marca en caso de fallo de carga de imágenes
+        function handleImageError(imageElement) {
+            const container = imageElement.parentElement;
+            container.innerHTML = `
+                <div class="w-full h-full bg-gradient-to-tr from-brand-200 to-accent-gold-100 flex flex-col justify-between p-8 text-center select-none fade-in">
+                    <div class="text-accent-gold-700 text-lg">✦ ✦ ✦</div>
+                    <div class="flex flex-col">
+                        <span class="font-serif text-3xl font-bold tracking-widest text-brand-900">LELELIS</span>
+                        <span class="text-[9px] tracking-[0.3em] font-sans text-brand-600 font-bold uppercase -mt-1">Store EC</span>
+                    </div>
+                    <div class="text-xs text-brand-800/70 italic font-light">Curaduría de Moda & Accesorios</div>
+                </div>
+            `;
+        }
+    </script>
+</body>
+</html>

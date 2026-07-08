@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | Lelelis Store EC</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                brand: {
+                  50: '#FAF8FC', 100: '#F4EEFB', 200: '#E8DCF7',
+                  300: '#D9C8EB', 600: '#9B7CC3', 800: '#5A3D7C', 900: '#2E124D',
+                },
+                accent: {
+                  gold: { 100: '#FBF7ED', 500: '#D1B46A', 600: '#BFA156', 700: '#9C7E39', }
+                }
+              },
+              fontFamily: {
+                sans: ['Montserrat', 'sans-serif'],
+                serif: ['Playfair Display', 'serif'],
+              }
+            }
+          }
+        }
+    </script>
+    
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FAF8FC; }
+        ::-webkit-scrollbar-thumb { background: #E8DCF7; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #9B7CC3; }
+        html { scroll-behavior: smooth; }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-brand-50 text-black font-sans antialiased selection:bg-brand-200 selection:text-black min-h-screen flex flex-col">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur-md shadow-sm py-4">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-3 items-center">
+            <!-- Izquierda: Logotipo de la marca -->
+            <div class="flex justify-start">
+                <a href="inicio.html" class="flex flex-col">
+                    <span class="font-serif text-2xl font-bold tracking-widest text-black">LELELIS</span>
+                    <span class="text-[9px] tracking-[0.3em] font-sans text-brand-600 font-bold uppercase text-center -mt-1">Store EC</span>
+                </a>
+            </div>
+            
+            <!-- Centro: Navegación perfectamente alineada -->
+            <div class="flex justify-center">
+                <nav class="text-xs font-semibold tracking-widest uppercase text-center">
+                    <a href="#contacto" class="text-brand-600 hover:text-accent-gold-700 transition-colors">Contacto</a>
+                </nav>
+            </div>
+
+            <!-- Derecha: Bloque vacío para mantener simetría visual pura -->
+            <div class="flex justify-end"></div>
+        </div>
+    </header>
+
+    <main class="flex-grow pt-24 pb-20">
+        <section id="contacto" class="max-w-6xl mx-auto px-6 py-8">
+            <div class="text-center max-w-2xl mx-auto space-y-4 mb-12">
+                <span class="text-xs font-bold tracking-[0.2em] uppercase text-accent-gold-700">Únete a Nosotras</span>
+                <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black leading-tight">
+                    Queremos conversar contigo
+                </h1>
+                <p class="text-xs text-neutral-600 max-w-lg mx-auto leading-relaxed font-light">
+                    ¿Tienes dudas sobre un artículo, deseas verificar disponibilidad o necesitas asesoría personalizada con tu outfit? Escríbenos con total confianza.
+                </p>
+                <div class="w-16 h-0.5 bg-accent-gold-500 mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 max-w-5xl mx-auto items-stretch">
+                
+                <!-- Columna Izquierda: Comunidad sin cambios de estilo -->
+                <div class="lg:col-span-5 space-y-8 flex flex-col justify-between">
+                    <div class="bg-white p-8 rounded-3xl border border-brand-100 shadow-sm space-y-6 flex-grow flex flex-col justify-center">
+                        <div class="space-y-3">
+                            <span class="text-3xl">✨</span>
+                            <h3 class="font-serif font-bold text-xl text-black">Un espacio pensado para ti</h3>
+                            <p class="text-xs text-neutral-600 leading-relaxed font-light">
+                                En Lelelis Store EC creemos que vestir con estilo es mucho más que comprar ropa: es crear un espacio donde compartimos inspiración, confianza y el amor por los detalles únicos.
+                            </p>
+                        </div>
+
+                        <!-- Enlaces de Comunidad -->
+                        <div class="space-y-4 pt-4 border-t border-brand-50">
+                            <!-- WhatsApp Comunidad -->
+                            <a href="https://wa.me/593991234567" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-brand-50 hover:bg-brand-100 border border-brand-100 hover:border-brand-200 transition-all duration-200 group">
+                                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-lg shadow-sm">💬</div>
+                                <div class="flex-grow">
+                                    <h4 class="text-xs font-bold text-black uppercase tracking-wider group-hover:text-brand-800 transition-colors">Nuestro Círculo de WhatsApp</h4>
+                                    <p class="text-[10px] text-neutral-500 font-light mt-0.5">Únete a nuestra comunidad de estilo y entérate de nuevos ingresos antes que nadie.</p>
+                                </div>
+                            </a>
+
+                            <!-- Instagram Comunidad -->
+                            <a href="https://instagram.com/lelelis.ec" target="_blank" class="flex items-center gap-4 p-4 rounded-2xl bg-brand-50 hover:bg-brand-100 border border-brand-100 hover:border-brand-200 transition-all duration-200 group">
+                                <div class="w-10 h-10 rounded-full bg-white flex items-center justify-center text-lg shadow-sm">📸</div>
+                                <div class="flex-grow">
+                                    <h4 class="text-xs font-bold text-black uppercase tracking-wider group-hover:text-brand-800 transition-colors">Inspiración en Instagram</h4>
+                                    <p class="text-[10px] text-neutral-500 font-light mt-0.5">@lelelis.ec — Formamos una comunidad para inspirarnos a brillar con looks únicos.</p>
+                                </div>
+                            </a>
+                        </div>
+                        
+                        <div class="p-4 bg-accent-gold-100/40 rounded-2xl border border-accent-gold-500/20 text-center">
+                            <p class="text-[10px] text-accent-gold-700 font-semibold uppercase tracking-wider">
+                                ✦ Disfruta de artículos seleccionados con amor ✦
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="text-center p-4 bg-brand-100/50 rounded-2xl border border-brand-200/40">
+                        <p class="text-[10px] text-neutral-500 font-light italic">
+                            Atención y asesoría de combinaciones de lunes a sábado en Guayaquil, Ecuador.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Columna Derecha: Formulario de contacto -->
+                <div class="lg:col-span-7">
+                    <div class="bg-white p-8 sm:p-10 rounded-3xl border border-brand-100 shadow-sm space-y-6">
+                        <div class="border-b border-brand-50 pb-4">
+                            <h3 class="font-serif font-bold text-lg text-black">Envíanos un mensaje</h3>
+                            <p class="text-[11px] text-neutral-500 font-light mt-1">Completa tus datos para enviarte una respuesta detallada por WhatsApp o correo.</p>
+                            <!-- Invitación de bajo compromiso integrada de manera natural al estilo -->
+                            <p class="text-[11px] text-brand-800 font-medium mt-3 flex items-center gap-1.5">
+                                ✨ ¡Déjanos tus datos para diseñar tu asesoría personalizada y armar tu look ideal!
+                            </p>
+                        </div>
+
+                        <!-- Formulario enriquecido con atributos de Goatify Forms -->
+                        <form id="contact-form" 
+                              onsubmit="handleContactSubmit(event)" 
+                              data-goatify-form-id="Xsyxr6hVKgXDJCxgnech" 
+                              data-goatify-form-slug="lelelis232001-gmail/formulario-lelelis-store-ec" 
+                              data-goatify-success-message="Gracias. Tu información fue enviada correctamente."
+                              class="space-y-5">
+                              
+                            <!-- Nombre -->
+                            <div class="space-y-1.5">
+                                <label class="text-[10px] font-bold uppercase tracking-wider text-neutral-700 block">Tu Nombre Completo *</label>
+                                <input id="form-name" name="nombre" type="text" required placeholder="Ej. Valentina Mendoza" class="w-full px-4 py-3 rounded-xl border border-brand-200 bg-brand-50/50 text-black text-xs focus:outline-none focus:ring-2 focus:ring-brand-600 transition-all">
+                            </div>
+
+                            <!-- Correo Electrónico -->
+                            <div class="space-y-1.5">
+                                <label class="text-[10px] font-bold uppercase tracking-wider text-neutral-700 block">Tu Correo Electrónico *</label>
+                                <input id="form-email" name="email" type="email" required placeholder="Ej. valentina@ejemplo.com" class="w-full px-4 py-3 rounded-xl border border-brand-200 bg-brand-50/50 text-black text-xs focus:outline-none focus:ring-2 focus:ring-brand-600 transition-all">
+                            </div>
+
+                            <!-- WhatsApp -->
+                            <div class="space-y-1.5">
+                                <label class="text-[10px] font-bold uppercase tracking-wider text-neutral-700 block">Tu número de WhatsApp *</label>
+                                <div class="grid grid-cols-[110px,1fr] gap-3">
+                                    <select id="form-code" name="codigo_pais" required class="px-2 py-3 rounded-xl border border-brand-200 bg-brand-50/50 text-black text-xs focus:outline-none focus:ring-2 focus:ring-brand-600 transition-all">
+                                        <option value="+593">+593 Ecuador</option>
+                                        <option value="+1">+1 USA/Canadá</option>
+                                        <option value="+57">+57 Colombia</option>
+                                        <option value="+52">+52 México</option>
+                                        <option value="+51">+51 Perú</option>
+                                        <option value="+34">+34 España</option>
+                                        <option value="+54">+54 Argentina</option>
+                                        <option value="+56">+56 Chile</option>
+                                    </select>
+                                    <input id="form-phone" name="whatsapp" type="tel" required placeholder="Ej. 0991234567" class="w-full px-4 py-3 rounded-xl border border-brand-200 bg-brand-50/50 text-black text-xs focus:outline-none focus:ring-2 focus:ring-brand-600 transition-all">
+                                </div>
+                            </div>
+
+                            <!-- Campo oculto para enviar a Goatify sin mostrarlo en la interfaz de usuario -->
+                            <input type="hidden" id="form-interest" name="servicio" value="Asesoría General / Cliente Lelelis">
+
+                            <!-- Mensaje -->
+                            <div class="space-y-1.5">
+                                <label class="text-[10px] font-bold uppercase tracking-wider text-neutral-700 block">Tu consulta o dudas *</label>
+                                <textarea id="form-message" name="mensaje" rows="4" required placeholder="Escríbenos lo que tienes en mente para ayudarte de inmediato..." class="w-full px-4 py-3 rounded-xl border border-brand-200 bg-brand-50/50 text-black text-xs focus:outline-none focus:ring-2 focus:ring-brand-600 transition-all resize-none"></textarea>
+                            </div>
+
+                            <!-- Botones de Acción -->
+                            <div class="pt-2 space-y-3">
+                                <button type="submit" class="w-full bg-brand-600 hover:bg-brand-800 text-white font-semibold py-3.5 rounded-xl text-[11px] uppercase tracking-wider transition-all duration-200 shadow-md hover:-translate-y-0.5">
+                                    Enviar
+                                </button>
+                                <p class="text-[9px] text-neutral-400 text-center leading-relaxed">
+                                    Al presionar el botón, se generará un mensaje personalizado y se abrirá una conversación en tu WhatsApp para brindarte una respuesta inmediata.
+                                </p>
+                            </div>
+
+                            <!-- Mensaje de Estado Nativo de Goatify -->
+                            <small data-goatify-form-status class="block text-center text-xs font-semibold mt-2 text-brand-600"></small>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-900 text-white py-12 border-t border-brand-800">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-xs text-brand-200 font-light">&copy; 2026 Lelelis Store EC. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Modal de Éxito de Contacto -->
+    <div id="contact-success-modal" class="fixed inset-0 z-[100] hidden items-center justify-center p-4 bg-brand-900/40 backdrop-blur-sm">
+        <div class="bg-white rounded-3xl max-w-sm w-full p-8 text-center space-y-6 shadow-2xl border border-brand-100">
+            <div class="w-14 h-14 bg-brand-100 text-brand-600 rounded-full flex items-center justify-center text-2xl mx-auto border border-brand-200">✨</div>
+            <div class="space-y-2">
+                <h3 class="font-serif text-xl font-bold text-black">¡Todo listo para chatear!</h3>
+                <p class="text-xs text-neutral-600 font-light leading-relaxed">
+                    Hemos preparado tu consulta. Te estamos redirigiendo directamente a WhatsApp para que nos envíes tu mensaje con un solo toque y te asesoremos de inmediato.
+                </p>
+            </div>
+            <button onclick="closeSuccessModal()" class="w-full bg-brand-600 hover:bg-brand-800 text-white font-semibold py-3 rounded-xl text-xs uppercase tracking-wider transition-colors">
+                Entendido
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Función para procesar y enviar el formulario de contacto vía WhatsApp
+        function handleContactSubmit(event) {
+            // Nota: No llamamos a event.preventDefault() para permitir que el script 
+            // de Goatify Forms ('goatify-form.js') escuche el evento submit y guarde los datos.
+
+            // Obtenemos los valores del formulario
+            const name = document.getElementById('form-name').value;
+            const email = document.getElementById('form-email').value;
+            const code = document.getElementById('form-code').value;
+            const phone = document.getElementById('form-phone').value;
+            const interest = document.getElementById('form-interest').value;
+            const message = document.getElementById('form-message').value;
+
+            // Construimos un mensaje sumamente cordial y ordenado
+            const baseText = "¡Hola Lelelis Store EC! ✨\n\nMi nombre es " + name + ".\n📧 Correo: " + email + "\n📱 WhatsApp: " + code + " " + phone + "\n\nEstoy interesada en: *" + interest + "*.\n\nMi consulta es:\n\"" + message + "\"\n\n¿Me podrían ayudar con esta información, por favor?";
+            
+            // Reemplazar con tu número de teléfono de WhatsApp real
+            const targetPhone = "593991234567"; 
+            const whatsappUrl = "https://wa.me/" + targetPhone + "?text=" + encodeURIComponent(baseText);
+
+            // Mostramos el modal de confirmación antes de redirigir
+            const successModal = document.getElementById('contact-success-modal');
+            successModal.classList.remove('hidden');
+            successModal.classList.add('flex');
+
+            // Guardamos la URL para ejecutarla en la redirección
+            successModal.dataset.whatsappUrl = whatsappUrl;
+        }
+
+        // Cierra el modal y ejecuta la redirección real en una nueva pestaña
+        function closeSuccessModal() {
+            const successModal = document.getElementById('contact-success-modal');
+            const url = successModal.dataset.whatsappUrl;
+            
+            successModal.classList.add('hidden');
+            successModal.classList.remove('flex');
+
+            if (url) {
+                window.open(url, '_blank');
+            }
+
+            // Reseteamos el formulario
+            document.getElementById('contact-form').reset();
+        }
+    </script>
+    
+    <!-- Script de Goatify Forms para almacenar respuestas de forma nativa -->
+    <script src="https://ia.goatify.app/embed/goatify-form.js" defer></script>
+</body>
+</html>
+```
+eof
+
+### Resumen de los cambios integrados:
+1. **Atributos de Goatify:** Agregados los atributos `data-goatify-form-id`, `data-goatify-form-slug` y `data-goatify-success-message` directamente a la etiqueta `<form>` de tu diseño de boutique, sin alterar sus estilos CSS.
+2. **Nombres de Inputs (`name`):** Agregados los campos `name` requeridos por Goatify (`nombre`, `email`, `codigo_pais`, `whatsapp`, `servicio`, `mensaje`) respetando totalmente las clases de Tailwind de tu formulario original.
+3. **Indicador de estado (`data-goatify-form-status`):** Añadido este elemento discretamente debajo de los botones con el estilo de tipografía de la marca para mostrar el estado del envío.
+4. **Script de Goatify:** Incluido el script `goatify-form.js` al final de la página.
+5. **Doble Acción Impecable:** Se removió el `event.preventDefault()` de la función inicial `handleContactSubmit` para permitir que Goatify procese la solicitud y guarde el registro en su base de datos al mismo tiempo que se prepara la redirección de WhatsApp.

@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuestro Espacio de Confianza | Lelelis Store EC</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                brand: {
+                  50: '#FAF8FC', 100: '#F4EEFB', 200: '#E8DCF7',
+                  300: '#D9C8EB', 600: '#9B7CC3', 800: '#5A3D7C', 900: '#2E124D',
+                },
+                accent: {
+                  gold: { 100: '#FBF7ED', 500: '#D1B46A', 600: '#BFA156', 700: '#9C7E39', }
+                }
+              },
+              fontFamily: {
+                sans: ['Montserrat', 'sans-serif'],
+                serif: ['Playfair Display', 'serif'],
+              }
+            }
+          }
+        }
+    </script>
+    
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FAF8FC; }
+        ::-webkit-scrollbar-thumb { background: #E8DCF7; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #9B7CC3; }
+        html { scroll-behavior: smooth; }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+        }
+        .faq-answer.active {
+            max-height: 200px; /* Ajuste automático de altura */
+        }
+    </style>
+</head>
+
+<body class="bg-brand-50 text-black font-sans antialiased selection:bg-brand-200 selection:text-black min-h-screen flex flex-col">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-white/95 backdrop-blur-md shadow-sm py-4">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-3 items-center">
+            <!-- Izquierda: Logotipo de la marca -->
+            <div class="flex justify-start">
+                <a href="productos.html" class="flex flex-col">
+                    <span class="font-serif text-2xl font-bold tracking-widest text-black">LELELIS</span>
+                    <span class="text-[9px] tracking-[0.3em] font-sans text-brand-600 font-bold uppercase text-center -mt-1">Store EC</span>
+                </a>
+            </div>
+            
+            <!-- Centro: Navegación perfectamente equilibrada -->
+            <div class="flex justify-center">
+                <nav class="text-xs font-semibold tracking-widest uppercase text-center">
+                    <a href="#main-header" class="text-brand-600 hover:text-accent-gold-700 transition-colors whitespace-nowrap">Nuestro Espacio de Confianza</a>
+                </nav>
+            </div>
+
+            <!-- Derecha: Bloque vacío para simetría visual pura -->
+            <div class="flex justify-end"></div>
+        </div>
+    </header>
+
+    <main class="flex-grow pt-24 pb-20">
+        <section class="max-w-4xl mx-auto px-6 py-8 text-center space-y-4">
+            <span class="text-xs font-bold tracking-[0.2em] uppercase text-accent-gold-700">Nuestro espacio de confianza</span>
+            <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-black leading-tight">
+                Opiniones y Preguntas Frecuentes
+            </h1>
+            <p class="text-xs text-neutral-600 max-w-lg mx-auto leading-relaxed font-light">
+                Queremos que te sientas cómoda en cada compra. Aquí te compartimos las experiencias de quienes ya nos eligieron y resolvemos las dudas más comunes antes de pedir.
+            </p>
+            <div class="w-16 h-0.5 bg-accent-gold-500 mx-auto mt-4"></div>
+        </section>
+
+        <section id="opiniones" class="max-w-6xl mx-auto px-6 py-12">
+            <div class="text-center mb-10 space-y-2">
+                <h2 class="font-serif text-2xl font-bold text-black">Experiencias de nuestra comunidad</h2>
+                <p class="text-xs text-neutral-500">Historias reales de chicas que ya combinan sus prendas con Lelelis</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Tarjeta Opinión 1 -->
+                <div class="bg-white p-8 rounded-3xl border border-brand-100 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="space-y-4">
+                        <div class="flex text-accent-gold-500 text-sm">★★★★★</div>
+                        <p class="text-xs text-neutral-700 leading-relaxed font-light italic">
+                            "Me dio mucha confianza la atención por WhatsApp. Me explicaron súper bien cómo estiraba la tela de la blusa y me quedó perfecta. Además coordinamos el envío a mi oficina en Urdesa muy rápido."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-6 mt-6 border-t border-brand-50">
+                        <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center font-bold text-xs text-brand-800">AM</div>
+                        <div>
+                            <h4 class="text-xs font-semibold text-black">Ana María G.</h4>
+                            <span class="text-[10px] text-neutral-400">Guayaquil, Urdesa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Opinión 2 -->
+                <div class="bg-white p-8 rounded-3xl border border-brand-100 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="space-y-4">
+                        <div class="flex text-accent-gold-500 text-sm">★★★★★</div>
+                        <p class="text-xs text-neutral-700 leading-relaxed font-light italic">
+                            "Compré la cartera con textura negra para salir los sábados y me encanta, me combina con todo. Es cómoda, ligera y súper bien acabada. La entrega fue rápida y súper amable."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-6 mt-6 border-t border-brand-50">
+                        <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center font-bold text-xs text-brand-800">KC</div>
+                        <div>
+                            <h4 class="text-xs font-semibold text-black">Kristel C.</h4>
+                            <span class="text-[10px] text-neutral-400">Guayaquil, Vía a la Costa</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tarjeta Opinión 3 -->
+                <div class="bg-white p-8 rounded-3xl border border-brand-100 shadow-sm flex flex-col justify-between hover:shadow-md transition-shadow">
+                    <div class="space-y-4">
+                        <div class="flex text-accent-gold-500 text-sm">★★★★★</div>
+                        <p class="text-xs text-neutral-700 leading-relaxed font-light italic">
+                            "¡Súper recomendadas! El trato es súper ameno, sientes que hablas con una amiga que te asesora de verdad. La bisutería dorada que compré no pesa nada y me la puse directo para una tarde de café."
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-6 mt-6 border-t border-brand-50">
+                        <div class="w-10 h-10 rounded-full bg-brand-100 flex items-center justify-center font-bold text-xs text-brand-800">VD</div>
+                        <div>
+                            <h4 class="text-xs font-semibold text-black">Valentina D.</h4>
+                            <span class="text-[10px] text-neutral-400">Guayaquil, Los Ceibos</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="max-w-3xl mx-auto px-6 py-12">
+            <div class="text-center mb-10 space-y-2">
+                <h2 class="font-serif text-2xl font-bold text-black">Preguntas Frecuentes</h2>
+                <p class="text-xs text-neutral-500">Resolvemos tus dudas de forma sencilla</p>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Pregunta 1 -->
+                <div class="bg-white rounded-2xl border border-brand-100 overflow-hidden shadow-sm transition-all">
+                    <button onclick="toggleFaq(1)" class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">¿Cómo coordinan las entregas en Guayaquil?</span>
+                        <span id="faq-icon-1" class="text-brand-600 font-bold transition-transform duration-300">+</span>
+                    </button>
+                    <div id="faq-ans-1" class="faq-answer">
+                        <div class="px-6 pb-5 text-xs text-neutral-600 leading-relaxed font-light border-t border-brand-50/50 pt-3">
+                            Coordinamos la entrega directa mediante mensajería confiable en la dirección que nos indiques (tu casa u oficina) dentro de Guayaquil. El costo de entrega se calcula de acuerdo con tu sector exacto y coordinamos previamente la hora para que estés lista para recibirlo.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pregunta 2 -->
+                <div class="bg-white rounded-2xl border border-brand-100 overflow-hidden shadow-sm transition-all">
+                    <button onclick="toggleFaq(2)" class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">¿Hacen envíos a otras ciudades de Ecuador?</span>
+                        <span id="faq-icon-2" class="text-brand-600 font-bold transition-transform duration-300">+</span>
+                    </button>
+                    <div id="faq-ans-2" class="faq-answer">
+                        <div class="px-6 pb-5 text-xs text-neutral-600 leading-relaxed font-light border-t border-brand-50/50 pt-3">
+                            ¡Claro que sí! Hacemos envíos seguros a nivel nacional a través de Servientrega. Una vez que despachamos el paquete, te compartimos de inmediato la foto de la guía para que puedas rastrear tus artículos en camino.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pregunta 3 -->
+                <div class="bg-white rounded-2xl border border-brand-100 overflow-hidden shadow-sm transition-all">
+                    <button onclick="toggleFaq(3)" class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">¿Cuáles son los métodos de pago que aceptan?</span>
+                        <span id="faq-icon-3" class="text-brand-600 font-bold transition-transform duration-300">+</span>
+                    </button>
+                    <div id="faq-ans-3" class="faq-answer">
+                        <div class="px-6 pb-5 text-xs text-neutral-600 leading-relaxed font-light border-t border-brand-50/50 pt-3">
+                            Para tu mayor comodidad, aceptamos transferencias bancarias directas, depósitos y efectivo para entregas previamente coordinadas. Al momento de conversar en WhatsApp, te compartimos de inmediato los datos de la cuenta para que puedas realizar la transacción de forma fácil.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pregunta 4 -->
+                <div class="bg-white rounded-2xl border border-brand-100 overflow-hidden shadow-sm transition-all">
+                    <button onclick="toggleFaq(4)" class="w-full px-6 py-5 flex justify-between items-center text-left focus:outline-none">
+                        <span class="text-xs font-bold text-black uppercase tracking-wider">¿Tienen local físico para probarse?</span>
+                        <span id="faq-icon-4" class="text-brand-600 font-bold transition-transform duration-300">+</span>
+                    </button>
+                    <div id="faq-ans-4" class="faq-answer">
+                        <div class="px-6 pb-5 text-xs text-neutral-600 leading-relaxed font-light border-t border-brand-50/50 pt-3">
+                            Trabajamos como tienda virtual en Guayaquil, lo que nos permite ofrecer una rotación constante de artículos lindos de temporada. Para compensar que no hay local, nos esforzamos en darte la asesoría de talle más transparente del mundo y resolver cualquier inquietud antes del envío.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-900 text-white py-12 border-t border-brand-800">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <p class="text-xs text-brand-200 font-light">&copy; 2026 Lelelis Store EC. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Animación de acordeón para las FAQ
+        function toggleFaq(id) {
+            const answer = document.getElementById('faq-ans-' + id);
+            const icon = document.getElementById('faq-icon-' + id);
+
+            if (answer.classList.contains('active')) {
+                answer.classList.remove('active');
+                answer.style.maxHeight = "0";
+                icon.textContent = "+";
+                icon.style.transform = "rotate(0deg)";
+            } else {
+                // Cerrar las otras que puedan estar abiertas para un look más limpio
+                document.querySelectorAll('.faq-answer').forEach(function(el) {
+                    el.classList.remove('active');
+                    el.style.maxHeight = "0";
+                });
+                document.querySelectorAll('[id^="faq-icon-"]').forEach(function(ic) {
+                    ic.textContent = "+";
+                    ic.style.transform = "rotate(0deg)";
+                });
+
+                answer.classList.add('active');
+                answer.style.maxHeight = "200px"; // Límite suficiente para el texto
+                icon.textContent = "−";
+                icon.style.transform = "rotate(180deg)";
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Por qué nosotros? | Lelelis Store EC</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                brand: {
+                  50: '#FAF8FC', 100: '#F4EEFB', 200: '#E8DCF7',
+                  300: '#D9C8EB', 600: '#9B7CC3', 800: '#5A3D7C', 900: '#2E124D',
+                },
+                accent: {
+                  gold: { 100: '#FBF7ED', 500: '#D1B46A', 600: '#BFA156', 700: '#9C7E39', }
+                }
+              },
+              fontFamily: {
+                sans: ['Montserrat', 'sans-serif'],
+                serif: ['Playfair Display', 'serif'],
+              }
+            }
+          }
+        }
+    </script>
+    
+    <style>
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #FAF8FC; }
+        ::-webkit-scrollbar-thumb { background: #E8DCF7; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #9B7CC3; }
+        html { scroll-behavior: smooth; }
+        
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-brand-50 text-black font-sans antialiased selection:bg-brand-200 selection:text-black">
+
+    <header id="main-header" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent py-4">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-3 items-center">
+            <!-- Izquierda: Logotipo de la marca -->
+            <div class="flex justify-start">
+                <a href="inicio.html" class="flex flex-col">
+                    <span class="font-serif text-2xl font-bold tracking-widest text-black">LELELIS</span>
+                    <span class="text-[9px] tracking-[0.3em] font-sans text-brand-600 font-bold uppercase text-center -mt-1">Store EC</span>
+                </a>
+            </div>
+            
+            <!-- Centro: Navegación perfectamente equilibrada en el medio -->
+            <div class="flex justify-center">
+                <nav class="text-xs font-semibold tracking-widest uppercase">
+                    <a href="#por-que-nosotros" class="text-brand-600 hover:text-accent-gold-700 transition-colors">¿Por qué nosotros?</a>
+                </nav>
+            </div>
+
+            <!-- Derecha: Bloque vacío para mantener simetría visual pura -->
+            <div class="flex justify-end"></div>
+        </div>
+    </header>
+
+    <main>
+        <section id="por-que-nosotros" class="relative min-h-screen flex items-center justify-center overflow-hidden py-24 md:py-32 bg-gradient-to-b from-white to-brand-50">
+            <!-- Blobs decorativos de fondo -->
+            <div class="absolute top-20 -left-20 w-80 h-80 bg-brand-100 rounded-full mix-blend-multiply filter blur-3xl opacity-60 animate-pulse"></div>
+            <div class="absolute bottom-10 -right-20 w-96 h-96 bg-accent-gold-100 rounded-full mix-blend-multiply filter blur-3xl opacity-40"></div>
+            
+            <div class="max-w-6xl mx-auto px-6 relative z-10 text-center space-y-16">
+                
+                <!-- Cabecera de la sección -->
+                <div class="space-y-4 fade-in-up">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-accent-gold-700 text-xs font-bold tracking-wider border border-brand-200 uppercase shadow-sm">
+                        ✦ Nuestra Propuesta de Valor ✦
+                    </div>
+                    
+                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-black leading-[1.2]">
+                        ¿Por qué nuestras clientas <br>
+                        <span class="italic text-accent-gold-700 font-normal">nos eligen?</span>
+                    </h1>
+                    <div class="w-16 h-0.5 bg-accent-gold-500 mx-auto mt-4"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left max-w-5xl mx-auto fade-in-up" style="animation-delay: 0.2s;">
+                    
+                    <!-- Tarjeta 1: Filtro de Tendencias -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand-100/60 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+                        <div class="space-y-6">
+                            <div class="w-12 h-12 bg-brand-50 text-accent-gold-700 rounded-full flex items-center justify-center text-2xl group-hover:bg-brand-100 transition-colors duration-300">
+                                🔍
+                            </div>
+                            <div class="space-y-2">
+                                <h3 class="font-serif font-bold text-black text-xl">Filtro de Tendencias</h3>
+                                <p class="text-xs text-neutral-600 leading-relaxed font-light">
+                                    Evitamos que tengas que buscar en cientos de perfiles o locales. Nos encargamos de rastrear los mejores estilos de la temporada para ponerlos a tu alcance de manera organizada y ágil.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 2: Asesoría Personalizada -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand-100/60 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+                        <div class="space-y-6">
+                            <div class="w-12 h-12 bg-brand-50 text-accent-gold-700 rounded-full flex items-center justify-center text-2xl group-hover:bg-brand-100 transition-colors duration-300">
+                                💬
+                            </div>
+                            <div class="space-y-2">
+                                <h3 class="font-serif font-bold text-black text-xl">Asesoría de Artículos</h3>
+                                <p class="text-xs text-neutral-600 leading-relaxed font-light">
+                                    Antes de concretar tu pedido, conversamos sobre el talle de los productos. Te explicamos de forma transparente el corte de cada prenda y la elasticidad de su tela para que elijas con tranquilidad.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tarjeta 3: Entregas en Guayaquil -->
+                    <div class="bg-white p-8 rounded-3xl shadow-sm border border-brand-100/60 hover:border-brand-200 hover:shadow-md transition-all duration-300 flex flex-col justify-between group">
+                        <div class="space-y-6">
+                            <div class="w-12 h-12 bg-brand-50 text-accent-gold-700 rounded-full flex items-center justify-center text-2xl group-hover:bg-brand-100 transition-colors duration-300">
+                                🛵
+                            </div>
+                            <div class="space-y-2">
+                                <h3 class="font-serif font-bold text-black text-xl">Entregas en la Ciudad</h3>
+                                <p class="text-xs text-neutral-600 leading-relaxed font-light">
+                                    Coordinamos la entrega directa en tu domicilio u oficina dentro de Guayaquil, adaptando el despacho de acuerdo a tu sector exacto para brindarte una experiencia cómoda y cercana.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="pt-8 fade-in-up text-center space-y-4" style="animation-delay: 0.4s;">
+                    <p class="text-xs text-neutral-500 font-light italic">
+                        Curaduría fina pensada para simplificar tu forma de vestir.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-brand-900 text-white py-12 text-center relative z-10">
+        <p class="text-xs tracking-wider text-brand-200">&copy; 2026 Lelelis Store EC. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+                header.classList.remove('bg-transparent', 'py-4');
+            } else {
+                header.classList.remove('bg-white/95', 'backdrop-blur-md', 'shadow-md', 'py-3');
+                header.classList.add('bg-transparent', 'py-4');
+            }
+        });
+    </script>
+</body>
+</html>
